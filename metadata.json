@@ -1,0 +1,5 @@
+{
+  "name": "Coqui TTS Interface",
+  "description": "A modern and serene user interface for text-to-speech synthesis, designed to work with Coqui TTS. It allows users to input text, select a voice, adjust speech parameters, and generate audio.",
+  "requestFramePermissions": []
+}
